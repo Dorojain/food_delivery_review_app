@@ -14,6 +14,13 @@ export type RestaurantCard = {
   deliveryMinutes: number;
 };
 
+/** A restaurant card on the list page, with its overall rating. */
+export type RestaurantListItem = RestaurantCard & {
+  /** Null until the restaurant has MIN_RATINGS_FOR_SCORE ratings. */
+  average: number | null;
+  ratingCount: number;
+};
+
 export type MenuItem = {
   id: number;
   name: string;

@@ -8,7 +8,7 @@ const body = Figtree({ variable: "--font-body", subsets: ["latin"] });
 
 export const metadata: Metadata = {
   title: { default: "Tiffin Trail", template: "%s | Tiffin Trail" },
-  description: "Restaurants ranked by reviews from delivered orders.",
+  description: "Food delivery across Bengaluru. Every rating comes from a delivered order.",
 };
 export const viewport: Viewport = { themeColor: "#ffc93c" };
 
@@ -18,8 +18,17 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body>
         <header className="site-header">
           <Link href="/" className="brand">
+            <span className="brand-mark" aria-hidden>
+              T
+            </span>
             Tiffin Trail
           </Link>
+          <nav aria-label="Main">
+            <Link href="/#how-it-works">How it works</Link>
+            <Link href="/#restaurants" className="nav-cta">
+              Order now
+            </Link>
+          </nav>
         </header>
         {children}
       </body>
