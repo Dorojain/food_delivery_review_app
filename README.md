@@ -1,6 +1,8 @@
-# Food delivery review app
+# Food delivery review app (Tiffin Trail)
 
-Restaurant list, restaurant page and review page. Next.js, with all data in Neon PostgreSQL.
+**Live app: https://tiffin-trail-blond.vercel.app**
+
+A landing page with restaurant browsing (cuisine filters, overall ratings on every card), a restaurant page with the menu and reviews, and a review page. Next.js, with all data in Neon PostgreSQL. Yellow and white theme.
 
 ## Run it
 
@@ -13,7 +15,7 @@ Run `npm run db:setup` again at any time to give the sample customer new orders 
 
 ## Deploy
 
-Import the repository in Vercel and add `DATABASE_URL` from your `.env`. Do not add `DATABASE_OWNER_URL`.
+Deployed on Vercel as the `tiffin-trail` project (`vercel.json` sets the Next.js framework and the `cle1` region, next to the Neon database). `DATABASE_URL` is set in the project's environment variables. Do not add `DATABASE_OWNER_URL`.
 
 ## Good to know
 
